@@ -1,10 +1,10 @@
 # Hey. I'm <span style="color:#1E90FF">V3Killer</span>.
 
 ![Electronics](https://img.shields.io/badge/Electronics-1E90FF?style=for-the-badge)
-![Hardware & Software](https://img.shields.io/badge/Embedded-1E90FF?style=for-the-badge)
-![Costum Devices](https://img.shields.io/badge/PCB_Design-1E90FF?style=for-the-badge)
-![DIY](https://img.shields.io/badge/RF-1E90FF?style=for-the-badge)
-![Hobbyist](https://img.shields.io/badge/RF-1E90FF?style=for-the-badge)
+![Hardware & Software](https://img.shields.io/badge/Hardware_%26_Software-1E90FF?style=for-the-badge)
+![Custom Devices](https://img.shields.io/badge/Custom_Devices-1E90FF?style=for-the-badge)
+![DIY](https://img.shields.io/badge/DIY-1E90FF?style=for-the-badge)
+![Hobbyist](https://img.shields.io/badge/Hobbyist-1E90FF?style=for-the-badge)
 
 <img src="assets/20261209_173011.jpg" alt="Project photo" width="240">
 
@@ -22,7 +22,7 @@ I design PCBs when needed or only on final versions, mess around with circuits, 
 
 I generally like the pain. Your average electronics enthusiast with huge ideas, sometimes lazy, but when I get an idea, I'll spend hours researching it — designing the circuit, putting the hardware together, writing the firmware and eventually getting everything to work.
 
-> At first, only I and God know how my code works. Then only God.
+At first, only I and God know how my code works. Then only God.
 
 ## 🔹 Currently messing with
 
@@ -35,6 +35,7 @@ I generally like the pain. Your average electronics enthusiast with huge ideas, 
 - 🔵 Random experiments with high voltage and other electronics
 - 🔵 Custom programmers
 - 🔵 RF devices
+- 🔵 A lot of random stuff
 
 ## 🔹 What's next
 
