@@ -41,7 +41,7 @@ At first, only I and God know how my code works. Then only God.
 
 Currently working on several things. Some are still on the workbench, some are a little further along.
 
-**New repos will be added soon.**
+**New repos will be added soon(in whenever i wont be lazy business days)**
 
 ---
 
