@@ -40,6 +40,7 @@ At first, only I and God know how my code works. Then only God.
 ## 🔹 What's next
 
 Currently working on several things. Some are still on the workbench, some are a little further along.
+Now im more into very realistic simracing gear. Instead of usual toy feel shifter imagine ffb, wibrations, mechanical feel like you are moving gears, true reverse wall with pulley on the knob, corvette style 7th gear. You feel like in a real car, gears grind and you feel it!
 
 **New repos will be added soon(in whenever i wont be lazy business days)**
 
