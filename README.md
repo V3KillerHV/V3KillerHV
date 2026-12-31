@@ -1,4 +1,4 @@
-# Hey. I'm <span style="color:#1E90FF">V3Killer</span>.
+# Hey. I'm <span style="color:#1E90FF">V3KillerHV (V3Killer</span>.
 
 ![Electronics](https://img.shields.io/badge/Electronics-1E90FF?style=for-the-badge)
 ![Hardware & Software](https://img.shields.io/badge/Hardware_%26_Software-1E90FF?style=for-the-badge)
@@ -16,13 +16,16 @@ That project started it all, so now it's my name.
 
 ## 🔹 About me
 
-I'm currently 17 and into electronics, embedded stuff and pretty much anything that involves making something work that probably shouldn't have been that complicated in the first place. I also like to fix broken devices. Mainly laptops and consoles.
+I'm currently 17 and into electronics, embedded stuff and pretty much anything that involves making something work that probably shouldn't have been that complicated in the first place. I also like to fix broken devices. Mainly laptops and consoles. I combine Phisical work (angle grinding drilling assembling painting) with knowledge and research, Aint one of these soft hands sissy boys.
 
 I design PCBs when needed or only on final versions, mess around with circuits, program microcontrollers and build my own devices. Sometimes it's a useful tool, sometimes it's an experiment, and sometimes it's just an idea I couldn't leave alone.
 
 I generally like the pain. Your average electronics enthusiast with huge ideas, sometimes lazy, but when I get an idea, I'll spend hours researching it — designing the circuit, putting the hardware together, writing the firmware and eventually getting everything to work.
 
 At first, only I and God know how my code works. Then only God.
+
+## 🔹 ASCII art template found in code i wrote:
+
 
 ## 🔹 Currently messing with
 
